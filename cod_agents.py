@@ -183,3 +183,4 @@ Provide your final adjudication in JSON format."""
             "verifier_stance": verifier_output.get("stance"),
             "skeptic_stance": skeptic_output.get("stance")
         }
+

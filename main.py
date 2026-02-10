@@ -227,3 +227,4 @@ async def analyze(req: AnalyzeRequest) -> JSONResponse:
 
     response["meta"]["latency_ms"] = _now_ms() - t0
     return JSONResponse(content=response)
+

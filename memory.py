@@ -114,3 +114,4 @@ class Memory:
                 "total_claims": total_claims,
                 "verdict_breakdown": verdict_counts
             }
+

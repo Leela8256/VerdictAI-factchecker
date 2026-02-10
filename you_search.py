@@ -41,3 +41,4 @@ class YouSearcher:
         support = await self.search(claim, num_results=5)
         refute = await self.search(f"debunk {claim}", num_results=5)
         return {"support": support, "refute": refute, "all": support + refute}
+

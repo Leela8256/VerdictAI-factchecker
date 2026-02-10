@@ -139,3 +139,4 @@ echo "  - Check http://localhost:8000 for UI"
 echo "  - Visit http://localhost:8000/docs for API docs"
 echo "  - Run 'python test_system.py' for component tests"
 echo ""
+

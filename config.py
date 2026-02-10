@@ -42,3 +42,4 @@ class Config:
         return len(missing) == 0
 
 config = Config()
+
